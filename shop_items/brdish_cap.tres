@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ShopItem" format=3 uid="uid://dsahpe24roagh"]
+
+[ext_resource type="Script" uid="uid://5wn0iwbys816" path="res://scripts/shop_item_resource.gd" id="1_kxqd6"]
+[ext_resource type="Texture2D" uid="uid://dregf3yb2h31k" path="res://assets/brdish/brdish-up-cap.png" id="2_pyb3n"]
+[ext_resource type="Texture2D" uid="uid://bf1xt1g4rmhh6" path="res://assets/brdish/brdish-down-cap.png" id="3_xh8rn"]
+[ext_resource type="Texture2D" uid="uid://cil6d4dq7v3vu" path="res://assets/brdish/brdish-cap.png" id="4_oruyh"]
+
+[resource]
+script = ExtResource("1_kxqd6")
+name = "Cap"
+type = "CHAR"
+texture = ExtResource("2_pyb3n")
+texture_preview = ExtResource("4_oruyh")
+cost = 100
+texture2 = ExtResource("3_xh8rn")
+metadata/_custom_type_script = "uid://5wn0iwbys816"

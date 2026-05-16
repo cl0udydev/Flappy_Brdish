@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ShopItem" format=3 uid="uid://h56j226b614k"]
+
+[ext_resource type="Script" uid="uid://5wn0iwbys816" path="res://scripts/shop_item_resource.gd" id="1_nja5j"]
+[ext_resource type="Texture2D" uid="uid://r5cddyqrlomg" path="res://assets/brdish/brdish-up.png" id="2_eis1r"]
+[ext_resource type="Texture2D" uid="uid://eejagrrh7ib6" path="res://assets/brdish/brdish-down.png" id="3_p4ggl"]
+[ext_resource type="Texture2D" uid="uid://dsmcrchuyww3o" path="res://assets/brdish/brdish-circle.png" id="4_0ima3"]
+
+[resource]
+script = ExtResource("1_nja5j")
+name = "Classic"
+type = "CHAR"
+texture = ExtResource("2_eis1r")
+texture_preview = ExtResource("4_0ima3")
+isUnlocked = true
+isEquipped = true
+texture2 = ExtResource("3_p4ggl")
+metadata/_custom_type_script = "uid://5wn0iwbys816"

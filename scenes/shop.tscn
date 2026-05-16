@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://d2x5tqp86i1s3"]
+
+[ext_resource type="Texture2D" uid="uid://bcwxlnbdl0xdu" path="res://assets/sprites/back-button.png" id="1_lx5au"]
+[ext_resource type="Script" uid="uid://dbj8aoork76kg" path="res://scripts/shop.gd" id="1_xfvoa"]
+[ext_resource type="FontFile" uid="uid://cyc2pyhs5tqdc" path="res://assets/LCD16x2Remastered-RegularV2.otf" id="3_1l46r"]
+
+[node name="shop" type="Node2D" unique_id=287550196]
+script = ExtResource("1_xfvoa")
+
+[node name="BackGround1" type="Sprite2D" parent="." unique_id=2034053036 groups=["bg"]]
+position = Vector2(-863, -45)
+scale = Vector2(1, 1.02)
+
+[node name="BackGround2" type="Sprite2D" parent="." unique_id=267402565 groups=["bg"]]
+position = Vector2(31, -45)
+scale = Vector2(1, 1.02)
+
+[node name="BackGround3" type="Sprite2D" parent="." unique_id=1217437507 groups=["bg"]]
+position = Vector2(926, -45)
+scale = Vector2(1, 1.02)
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=2107814950]
+visible = false
+offset_left = -792.0
+offset_top = -461.0
+offset_right = -664.0
+offset_bottom = -267.0
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+
+[node name="camera" type="Camera2D" parent="." unique_id=675962022]
+zoom = Vector2(0.5, 0.5)
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=768301391]
+offset_left = -1147.0
+offset_top = -644.0
+offset_right = -949.0
+offset_bottom = -458.0
+texture_normal = ExtResource("1_lx5au")
+stretch_mode = 0
+
+[node name="TotalScoreLabel" type="Label" parent="." unique_id=569436014]
+offset_left = -857.0
+offset_top = -585.0
+offset_right = -596.0
+offset_bottom = -462.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1l46r")
+theme_override_font_sizes/font_size = 50
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1570355945]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1059.0
+offset_top = -328.0
+offset_right = 1062.0
+offset_bottom = 663.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer" unique_id=1607291734]
+layout_mode = 2
+size_flags_horizontal = 2
+size_flags_vertical = 6
+theme_override_constants/separation = 30
+
+[node name="BGButton" type="Button" parent="." unique_id=1846811153]
+offset_left = -1062.0
+offset_top = -419.0
+offset_right = -907.0
+offset_bottom = -311.0
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1l46r")
+theme_override_font_sizes/font_size = 50
+text = "BG"
+
+[node name="CharButton" type="Button" parent="." unique_id=996396779]
+offset_left = -858.0
+offset_top = -421.0
+offset_right = -440.0
+offset_bottom = -311.0
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1l46r")
+theme_override_font_sizes/font_size = 50
+text = "Player"
+
+[node name="PipeButton" type="Button" parent="." unique_id=720066460]
+offset_left = -382.0
+offset_top = -421.0
+offset_right = -4.0
+offset_bottom = -311.0
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1l46r")
+theme_override_font_sizes/font_size = 50
+text = "Pipe
+"
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="BGButton" to="." method="_on_bg_button_pressed"]
+[connection signal="pressed" from="CharButton" to="." method="_on_char_button_pressed"]
+[connection signal="pressed" from="PipeButton" to="." method="_on_pipe_button_pressed"]

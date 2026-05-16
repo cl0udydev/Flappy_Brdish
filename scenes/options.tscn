@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://qbts5kkxa22v"]
+
+[ext_resource type="Script" uid="uid://ch3rqyjrs5rbe" path="res://scripts/options.gd" id="1_yjkok"]
+[ext_resource type="Texture2D" uid="uid://bcwxlnbdl0xdu" path="res://assets/sprites/back-button.png" id="2_2iy26"]
+[ext_resource type="Texture2D" uid="uid://da8ism3l0tufa" path="res://assets/sprites/song-on-button.png" id="3_kv8mn"]
+[ext_resource type="Texture2D" uid="uid://cp34bwryr7g4v" path="res://assets/sprites/sfx-on-button.png" id="4_1sggn"]
+[ext_resource type="Texture2D" uid="uid://mmqltxh57rkq" path="res://assets/sprites/restart-button.png" id="5_e6vpq"]
+[ext_resource type="Texture2D" uid="uid://be67e4lvgh0ns" path="res://assets/sprites/unpause-button.png" id="6_o7i7e"]
+
+[sub_resource type="Animation" id="Animation_c2u1v"]
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PanelContainer:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05)]
+}
+
+[sub_resource type="Animation" id="Animation_sx3uy"]
+resource_name = "appear"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PanelContainer:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(1.5, 1.5)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_c2u1v"]
+_data = {
+&"RESET": SubResource("Animation_c2u1v"),
+&"appear": SubResource("Animation_sx3uy")
+}
+
+[node name="Options" type="CanvasLayer" unique_id=1602046256]
+process_mode = 3
+layer = 15
+script = ExtResource("1_yjkok")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1886587286]
+process_mode = 3
+libraries/ = SubResource("AnimationLibrary_c2u1v")
+autoplay = &"appear"
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=2139380979]
+process_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -290.73953
+offset_top = -188.93752
+offset_right = 290.7395
+offset_bottom = 188.9375
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1e-05, 1e-05)
+pivot_offset = Vector2(290, 188)
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=307747052]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 40
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer" unique_id=460393015]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/separation = 30
+
+[node name="SongButton" type="TextureButton" parent="PanelContainer/MarginContainer/HBoxContainer" unique_id=1357207119]
+layout_mode = 2
+texture_normal = ExtResource("3_kv8mn")
+stretch_mode = 0
+
+[node name="SFXButton" type="TextureButton" parent="PanelContainer/MarginContainer/HBoxContainer" unique_id=1244976685]
+layout_mode = 2
+texture_normal = ExtResource("4_1sggn")
+stretch_mode = 0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/MarginContainer" unique_id=385108226]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_constants/separation = 30
+
+[node name="BackButton" type="TextureButton" parent="PanelContainer/MarginContainer/HBoxContainer2" unique_id=2004511385 groups=["buttons"]]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = ExtResource("2_2iy26")
+stretch_mode = 0
+
+[node name="RestartButton" type="TextureButton" parent="PanelContainer/MarginContainer/HBoxContainer2" unique_id=680475772 groups=["buttons"]]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture_normal = ExtResource("5_e6vpq")
+stretch_mode = 0
+
+[node name="UnpauseButton" type="TextureButton" parent="PanelContainer/MarginContainer/HBoxContainer2" unique_id=1051080370]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture_normal = ExtResource("6_o7i7e")
+stretch_mode = 0
+
+[connection signal="pressed" from="PanelContainer/MarginContainer/HBoxContainer/SongButton" to="." method="_on_song_button_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/HBoxContainer/SFXButton" to="." method="_on_sfx_button_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/HBoxContainer2/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/HBoxContainer2/RestartButton" to="." method="_on_restart_button_pressed"]
+[connection signal="pressed" from="PanelContainer/MarginContainer/HBoxContainer2/UnpauseButton" to="." method="_on_unpause_button_pressed"]

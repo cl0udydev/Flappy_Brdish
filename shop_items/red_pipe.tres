@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ShopItem" format=3 uid="uid://octmdk2imapl"]
+
+[ext_resource type="Script" uid="uid://5wn0iwbys816" path="res://scripts/shop_item_resource.gd" id="1_57268"]
+[ext_resource type="Texture2D" uid="uid://b1uy5ng4qm1ov" path="res://assets/sprites/pipe-red.png" id="2_f4dpg"]
+[ext_resource type="Texture2D" uid="uid://bkw2f38bvybb2" path="res://assets/shop_items/pipe-red.png" id="3_ha4dq"]
+
+[resource]
+script = ExtResource("1_57268")
+name = "Red pipe"
+type = "PIPE"
+texture = ExtResource("2_f4dpg")
+texture_preview = ExtResource("3_ha4dq")
+cost = 100
+metadata/_custom_type_script = "uid://5wn0iwbys816"

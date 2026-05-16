@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ShopItem" format=3 uid="uid://cby5h3u0aebhw"]
+
+[ext_resource type="Script" uid="uid://5wn0iwbys816" path="res://scripts/shop_item_resource.gd" id="1_pr6nk"]
+[ext_resource type="Texture2D" uid="uid://t75l7benogil" path="res://assets/sprites/background-day.png" id="2_u1aep"]
+[ext_resource type="Texture2D" uid="uid://b23c7i8c17o5i" path="res://assets/shop_items/background-day.png" id="3_scrro"]
+
+[resource]
+script = ExtResource("1_pr6nk")
+name = "Day BG"
+type = "BG"
+texture = ExtResource("2_u1aep")
+texture_preview = ExtResource("3_scrro")
+isUnlocked = true
+isEquipped = true
+metadata/_custom_type_script = "uid://5wn0iwbys816"

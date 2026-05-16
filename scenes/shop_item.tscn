@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://nm04bw26jfuy"]
+
+[ext_resource type="Script" uid="uid://xnvlnfi6f7tm" path="res://scripts/shop_item.gd" id="1_lrx6i"]
+[ext_resource type="FontFile" uid="uid://cyc2pyhs5tqdc" path="res://assets/LCD16x2Remastered-RegularV2.otf" id="2_btjjm"]
+
+[node name="shop_item" type="PanelContainer" unique_id=323255180]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_lrx6i")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=812741806]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=322574263]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=303713623]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(360, 360)
+layout_mode = 2
+expand_mode = 1
+
+[node name="ItemName" type="Label" parent="MarginContainer/VBoxContainer" unique_id=194901979]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_btjjm")
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=2098585954]
+layout_mode = 2
+
+[node name="ItemCost" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=2140787063]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_fonts/font = ExtResource("2_btjjm")
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1799263734]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_btjjm")
+theme_override_font_sizes/font_size = 30
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/BuyButton" to="." method="_on_buy_button_pressed"]

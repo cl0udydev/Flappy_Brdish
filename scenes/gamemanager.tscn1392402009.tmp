@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ckoaxh7nnwbt0"]
+
+[ext_resource type="Script" uid="uid://bn5si6eqn3nmn" path="res://scripts/GameManager.gd" id="1_chw0s"]
+[ext_resource type="Script" uid="uid://5wn0iwbys816" path="res://scripts/shop_item_resource.gd" id="2_w7is2"]
+[ext_resource type="Resource" uid="uid://cby5h3u0aebhw" path="res://shop_items/day_bg.tres" id="3_opddj"]
+[ext_resource type="Resource" uid="uid://bckapsx63dwfl" path="res://shop_items/night_bg.tres" id="4_w7is2"]
+[ext_resource type="Resource" uid="uid://h56j226b614k" path="res://shop_items/brdish.tres" id="5_opddj"]
+[ext_resource type="Resource" uid="uid://co3fltru87s7k" path="res://shop_items/evening_bg.tres" id="6_7lrkp"]
+[ext_resource type="Resource" uid="uid://dsahpe24roagh" path="res://shop_items/brdish_cap.tres" id="7_rc1hy"]
+[ext_resource type="Resource" uid="uid://b4ded3q4vfsta" path="res://shop_items/pipe.tres" id="8_ppkth"]
+[ext_resource type="Resource" uid="uid://octmdk2imapl" path="res://shop_items/red_pipe.tres" id="9_gwg73"]
+[ext_resource type="PackedScene" uid="uid://qbts5kkxa22v" path="res://scenes/options.tscn" id="10_l8mck"]
+
+[node name="GameManager" type="Node" unique_id=182633818]
+script = ExtResource("1_chw0s")
+catalog = Array[ExtResource("2_w7is2")]([ExtResource("3_opddj"), ExtResource("4_w7is2"), ExtResource("6_7lrkp"), ExtResource("5_opddj"), ExtResource("7_rc1hy"), ExtResource("8_ppkth"), ExtResource("9_gwg73")])
+options_scene = ExtResource("10_l8mck")

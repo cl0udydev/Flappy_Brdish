@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://cnca4tmfyw6y1"]
+
+[ext_resource type="Script" uid="uid://dxx8oftp1n5kb" path="res://scripts/pipe.gd" id="1_arpqm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8x3ej"]
+size = Vector2(47, 317.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_arpqm"]
+size = Vector2(47, 317.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8p0di"]
+size = Vector2(5, 97)
+
+[node name="Pipe" type="Node2D" unique_id=1463527532]
+script = ExtResource("1_arpqm")
+
+[node name="TopPipe" type="StaticBody2D" parent="." unique_id=1328271936]
+position = Vector2(0, -246)
+
+[node name="Sprite2D" type="Sprite2D" parent="TopPipe" unique_id=1815564494]
+rotation = 6.2831855
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopPipe" unique_id=1936875512]
+position = Vector2(0, -0.75)
+shape = SubResource("RectangleShape2D_8x3ej")
+
+[node name="BottomPipe" type="StaticBody2D" parent="." unique_id=855844516]
+position = Vector2(0, 172)
+
+[node name="Sprite2D" type="Sprite2D" parent="BottomPipe" unique_id=1544859049]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomPipe" unique_id=854903215]
+position = Vector2(0, 0.75)
+shape = SubResource("RectangleShape2D_arpqm")
+
+[node name="ScoreArea" type="Area2D" parent="." unique_id=1991455292]
+position = Vector2(18, -42)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreArea" unique_id=619414870]
+position = Vector2(14, 5)
+shape = SubResource("RectangleShape2D_8p0di")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1021737238]
+position = Vector2(-6, -49)
+rect = Rect2(-22, -10, 56, 36)
+
+[connection signal="body_entered" from="ScoreArea" to="." method="_on_score_area_body_entered"]
+[connection signal="screen_entered" from="VisibleOnScreenNotifier2D" to="." method="_pipe_screen_entered_"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_pipe_screen_exited"]

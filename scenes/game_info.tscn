@@ -1,0 +1,456 @@
+[gd_scene format=3 uid="uid://bcpodtyw2w08b"]
+
+[ext_resource type="Script" uid="uid://djxlba2ff5mme" path="res://scripts/game_info.gd" id="1_wmavl"]
+[ext_resource type="Texture2D" uid="uid://bcwxlnbdl0xdu" path="res://assets/sprites/back-button.png" id="2_dwjpw"]
+[ext_resource type="FontFile" uid="uid://cyc2pyhs5tqdc" path="res://assets/LCD16x2Remastered-RegularV2.otf" id="3_1ow7r"]
+[ext_resource type="Texture2D" uid="uid://ue7myfj2xyf2" path="res://assets/github.png" id="4_qau4a"]
+[ext_resource type="Texture2D" uid="uid://clrp7u6m2q843" path="res://assets/telegram.png" id="5_n22sc"]
+[ext_resource type="Texture2D" uid="uid://0jped34ysdu7" path="res://assets/youtube.png" id="6_44k6p"]
+
+[node name="game_info" type="Node2D" unique_id=683693877]
+script = ExtResource("1_wmavl")
+
+[node name="BackGround1" type="Sprite2D" parent="." unique_id=836220927 groups=["bg"]]
+position = Vector2(-863, -45)
+scale = Vector2(1, 1.02)
+
+[node name="BackGround2" type="Sprite2D" parent="." unique_id=773963038 groups=["bg"]]
+position = Vector2(31, -45)
+scale = Vector2(1, 1.02)
+
+[node name="BackGround3" type="Sprite2D" parent="." unique_id=1429903422 groups=["bg"]]
+position = Vector2(926, -45)
+scale = Vector2(1, 1.02)
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=87383441]
+offset_left = -1147.0
+offset_top = -644.0
+offset_right = -976.6774
+offset_bottom = -484.0
+texture_normal = ExtResource("2_dwjpw")
+stretch_mode = 0
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1054594894]
+zoom = Vector2(0.5, 0.5)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1559710738]
+offset_left = -1091.0
+offset_top = -321.0
+offset_right = 508.0
+offset_bottom = 605.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=764680508]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 10
+
+[node name="MarginContainer" type="MarginContainer" parent="ScrollContainer/VBoxContainer" unique_id=51040689]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="Version_1_7" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1553586736]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Beta 1.0.9: (15.05.26)"
+
+[node name="Version_1_7_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1939968576]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-добавлен прототип магазина
+-добавлена пауза при сворачивании игры
+-добавлены соавторы игры
+-добавлены кликабельные ссылки на соц
+сети создателей игры
+"
+
+[node name="Version_1_6" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=265362528]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Beta 1.0.8: (12.05.26)"
+
+[node name="Version_1_6_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1493021674]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-добавлен total score, являющийся валютой
+-изменено разрешение текстур
+"
+
+[node name="Version_1_5_2" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1675278081]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Beta 1.0.7: (12.05.26)"
+
+[node name="Version_1_5_2_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=801841927]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-переработана пауза
+"
+
+[node name="Version_1_5_1" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=790509099]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Beta 1.0.6: (11.05.26)"
+
+[node name="Version_1_5_1_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=132585149]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-пофикшен баг с паузой
+-добавлено меню настроек
+"
+
+[node name="Version_1_5" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=442603678]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Beta 1.0.5: (11.05.26)"
+
+[node name="Version_1_5_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1004372957]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-пофикшен два бага с паузой
+-обновлены спрайты
+-изменена музыка
+-изменен задний фон
+"
+
+[node name="Version_1_4" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1562748693]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Beta 1.0.4: (11.05.26)"
+
+[node name="Version_1_4_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1890961629]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-пофикшен баг с прыжком в паузе
+-изменён спрайт брдыща
+-изменены  почти все иконки и задний фон
+-добавлен макет под магазин (иконка брдыща
+в главном меню)
+-добавлена возможность переворачивать экран
+при перевороте устройства
+"
+
+[node name="Version_1_3" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=553971195]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Beta 1.0.3: (10.05.26)"
+
+[node name="Version_1_3_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=770592167]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-добавлена вкладка информации
+-исправлен баг когда клик на часть 
+меню вызывал прыжок
+-добавлена пауза внутри игры
+-пофикшены некоторые маленькие баги
+"
+
+[node name="Version_1_2" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1464502504]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Beta 1.0.1: (10.05.26)"
+
+[node name="Version_1_2_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1971207078]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-добавлена фоновая музыка
+-изменён основной шрифт
+"
+
+[node name="Version_1_1" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=903737195]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Beta 1.0.0: (10.05.26)"
+
+[node name="Version_1_1_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=792958263]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-пофикшены баги с растяжением экрана
+"
+
+[node name="Alpha_1_0_0" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1631250157]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Alpha 1.0.0: (09.05.26)"
+
+[node name="Alpha_1_0_0_info" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1715544273]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-релиз альфы
+"
+
+[node name="GameAuthorLabel" type="Label" parent="." unique_id=1871329396]
+offset_left = -842.0
+offset_top = -610.0
+offset_right = 898.0
+offset_bottom = -447.0
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 50
+text = "Game was created by cloudyDev
+"
+
+[node name="PatchNoteLabel" type="Label" parent="." unique_id=403669495]
+offset_left = -1062.0
+offset_top = -449.0
+offset_right = -342.0
+offset_bottom = -369.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 50
+text = "Patch notes:"
+
+[node name="Label" type="Label" parent="." unique_id=604773084]
+offset_left = 690.0
+offset_top = -404.0
+offset_right = 836.25
+offset_bottom = -339.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "and"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2136564698]
+offset_left = 549.0
+offset_top = -205.0
+offset_right = 1077.0
+offset_bottom = 496.0
+theme_override_constants/separation = 50
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=1939384058]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Soundtrack:"
+
+[node name="Label3" type="Label" parent="VBoxContainer" unique_id=484510482]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Eclipse"
+
+[node name="Label4" type="Label" parent="VBoxContainer" unique_id=1950164898]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Сoncept:"
+
+[node name="Label5" type="Label" parent="VBoxContainer" unique_id=955826042]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "zhindrr"
+
+[node name="Label6" type="Label" parent="VBoxContainer" unique_id=1842412072]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Help with
+ sprites:"
+
+[node name="Label7" type="Label" parent="VBoxContainer" unique_id=1239114462]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "qskiit"
+
+[node name="CloudyLink" type="Label" parent="." unique_id=18064644]
+offset_left = 345.0
+offset_top = -673.0
+offset_right = 940.0
+offset_bottom = -481.0
+theme_override_font_sizes/font_size = 130
+text = "__________"
+
+[node name="CloudyButton" type="LinkButton" parent="." unique_id=857317522]
+offset_left = 344.0
+offset_top = -618.0
+offset_right = 892.0
+offset_bottom = -525.0
+uri = "https://github.com/cl0udydev"
+
+[node name="EclipseLink" type="Label" parent="." unique_id=536592133]
+offset_left = 639.0
+offset_top = -165.0
+offset_right = 1000.0
+offset_bottom = 27.0
+theme_override_font_sizes/font_size = 130
+text = "______"
+
+[node name="EclipseButton" type="LinkButton" parent="." unique_id=99480699]
+offset_left = 627.0
+offset_top = -102.0
+offset_right = 982.0
+offset_bottom = -9.0
+uri = "https://t.me/insomnium_eclipse"
+
+[node name="QsketLink" type="Label" parent="." unique_id=1981658239]
+offset_left = 672.0
+offset_top = 364.0
+offset_right = 1003.0
+offset_bottom = 556.0
+theme_override_font_sizes/font_size = 130
+text = "_____"
+
+[node name="QsketButton" type="LinkButton" parent="." unique_id=2001034686]
+offset_left = 659.0
+offset_top = 425.0
+offset_right = 958.0
+offset_bottom = 509.0
+uri = "https://www.youtube.com/@qskiit"
+
+[node name="ZhindrrLink" type="Label" parent="." unique_id=88162791]
+offset_left = 641.0
+offset_top = 58.0
+offset_right = 1002.0
+offset_bottom = 250.0
+theme_override_font_sizes/font_size = 130
+text = "______"
+
+[node name="ZhindrrButton" type="LinkButton" parent="." unique_id=2062782088]
+offset_left = 640.0
+offset_top = 123.0
+offset_right = 969.0
+offset_bottom = 207.0
+uri = "https://t.me/ohelov"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1886437578]
+offset_left = 926.0
+offset_top = -626.0
+offset_right = 1037.0
+offset_bottom = -515.0
+texture = ExtResource("4_qau4a")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=247825902]
+offset_left = 1004.0
+offset_top = -101.0
+offset_right = 1100.0
+offset_bottom = -5.0
+texture = ExtResource("5_n22sc")
+expand_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1776200976]
+offset_left = 1003.0
+offset_top = 126.0
+offset_right = 1099.0
+offset_bottom = 222.0
+texture = ExtResource("5_n22sc")
+expand_mode = 1
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=303826001]
+offset_left = 984.0
+offset_top = 434.0
+offset_right = 1079.926
+offset_bottom = 504.0
+texture = ExtResource("6_44k6p")
+expand_mode = 1
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dvqotlvm18q7m"]
+
+[ext_resource type="Script" uid="uid://bk4qqava8gk1u" path="res://scripts/audio_player.gd" id="1_1qhh7"]
+
+[node name="AudioPlayer" type="Node" unique_id=600790844]
+process_mode = 3
+script = ExtResource("1_1qhh7")
+
+[node name="MusicStreamPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1560313173]
+volume_db = -20.0
+autoplay = true
+
+[node name="SoundStreamPlayer" type="AudioStreamPlayer2D" parent="." unique_id=521542458]
+volume_db = -10.0
+
+[node name="ScoreUpStreamPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1887383788]
+volume_db = -15.0

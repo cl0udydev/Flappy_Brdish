@@ -1,0 +1,175 @@
+[gd_scene format=3 uid="uid://biu47f36fidjy"]
+
+[ext_resource type="Script" uid="uid://w1owfqdylyf3" path="res://scripts/menu.gd" id="1_yqeox"]
+[ext_resource type="PackedScene" uid="uid://qbts5kkxa22v" path="res://scenes/options.tscn" id="2_70i5f"]
+[ext_resource type="Texture2D" uid="uid://dx2rg5dmhko2n" path="res://assets/sprites/bg-button.png" id="2_g3eks"]
+[ext_resource type="FontFile" uid="uid://cyc2pyhs5tqdc" path="res://assets/LCD16x2Remastered-RegularV2.otf" id="2_vjb58"]
+[ext_resource type="Texture2D" uid="uid://d17yigm5lewp0" path="res://assets/brdish/brdish.png" id="3_con2f"]
+[ext_resource type="Texture2D" uid="uid://cne5a4djd4p71" path="res://assets/sprites/bg-pressed-button.png" id="3_v86rl"]
+[ext_resource type="Texture2D" uid="uid://ciw144hcceiya" path="res://assets/sprites/bg-hover-button.png" id="4_13sgg"]
+[ext_resource type="Texture2D" uid="uid://04gbs2oa3cgi" path="res://assets/sprites/info-button.png" id="4_mhnvy"]
+[ext_resource type="Texture2D" uid="uid://cot5v4o5olgc5" path="res://assets/sprites/options-button.png" id="5_4ytvr"]
+[ext_resource type="Texture2D" uid="uid://warikgvxhh71" path="res://assets/sprites/shop-button.png" id="10_mj5lg"]
+
+[node name="Menu" type="Node2D" unique_id=1152877526]
+script = ExtResource("1_yqeox")
+options_scene = ExtResource("2_70i5f")
+
+[node name="BackGround1" type="Sprite2D" parent="." unique_id=68332052 groups=["bg"]]
+position = Vector2(-916.2571, -66.99999)
+scale = Vector2(0.96, 0.979)
+
+[node name="BackGround2" type="Sprite2D" parent="." unique_id=1350019853 groups=["bg"]]
+position = Vector2(-17.25708, -66.99999)
+scale = Vector2(0.96, 0.979)
+
+[node name="BackGround3" type="Sprite2D" parent="." unique_id=358384455 groups=["bg"]]
+position = Vector2(881.7429, -66.99999)
+scale = Vector2(0.96, 0.979)
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1060869595]
+zoom = Vector2(0.5, 0.5)
+
+[node name="PlayButton" type="TextureButton" parent="." unique_id=645387340]
+offset_left = -246.0
+offset_top = 38.0
+offset_right = 225.0
+offset_bottom = 213.0
+texture_normal = ExtResource("2_g3eks")
+texture_pressed = ExtResource("3_v86rl")
+texture_hover = ExtResource("4_13sgg")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="PlayButton" unique_id=708644794]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 29.0
+offset_right = 438.0
+offset_bottom = 157.0
+theme_override_colors/font_color = Color(0.972549, 0.49019608, 0.22745098, 1)
+theme_override_colors/font_outline_color = Color(0.15294118, 0.14509805, 0.35686275, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("2_vjb58")
+theme_override_font_sizes/font_size = 80
+text = "Play"
+
+[node name="ExitButton" type="TextureButton" parent="." unique_id=1173058661]
+offset_left = -246.0
+offset_top = 332.0
+offset_right = 225.0
+offset_bottom = 507.0
+texture_normal = ExtResource("2_g3eks")
+texture_pressed = ExtResource("3_v86rl")
+texture_hover = ExtResource("4_13sgg")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="ExitButton" unique_id=351570603]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 29.0
+offset_right = 438.0
+offset_bottom = 157.0
+theme_override_colors/font_color = Color(0.972549, 0.49019608, 0.22745098, 1)
+theme_override_colors/font_outline_color = Color(0.15294118, 0.14509805, 0.35686275, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("2_vjb58")
+theme_override_font_sizes/font_size = 80
+text = "Exit"
+
+[node name="ResetButton" type="TextureButton" parent="." unique_id=1786802282]
+offset_left = -989.0
+offset_top = 439.0
+offset_right = -615.75793
+offset_bottom = 592.0
+texture_normal = ExtResource("2_g3eks")
+texture_pressed = ExtResource("3_v86rl")
+texture_hover = ExtResource("4_13sgg")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="ResetButton" unique_id=1438717242]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 31.0
+offset_right = 393.0
+offset_bottom = 226.0
+theme_override_colors/font_color = Color(0.972549, 0.49019608, 0.22745098, 1)
+theme_override_colors/font_outline_color = Color(0.15294118, 0.14509805, 0.35686275, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("2_vjb58")
+theme_override_font_sizes/font_size = 55
+text = "reset
+"
+
+[node name="BestScoreLabel" type="Label" parent="." unique_id=1780269013]
+offset_left = -1084.0
+offset_top = 342.0
+offset_right = -460.0
+offset_bottom = 517.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("2_vjb58")
+theme_override_font_sizes/font_size = 40
+
+[node name="VersionLabel" type="Label" parent="." unique_id=510483076]
+offset_left = 536.0
+offset_top = 552.0
+offset_right = 1136.0
+offset_bottom = 632.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("2_vjb58")
+theme_override_font_sizes/font_size = 50
+text = "Beta 1.0.9"
+
+[node name="TitleLabel" type="Label" parent="." unique_id=1534791385]
+offset_left = -580.0
+offset_top = -554.0
+offset_right = 140.0
+offset_bottom = -231.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("2_vjb58")
+theme_override_font_sizes/font_size = 100
+text = "Flappy
+"
+
+[node name="TitlePicture" type="TextureRect" parent="." unique_id=419552268]
+offset_left = 233.0
+offset_top = -601.0
+offset_right = 734.61554
+offset_bottom = -279.0
+texture = ExtResource("3_con2f")
+expand_mode = 1
+
+[node name="InfoButton" type="TextureButton" parent="." unique_id=1749525030]
+offset_left = -1138.0
+offset_top = -633.0
+offset_right = -932.98505
+offset_bottom = -431.0
+texture_normal = ExtResource("4_mhnvy")
+stretch_mode = 0
+
+[node name="ShopButton" type="TextureButton" parent="." unique_id=1989225838]
+offset_left = -1137.0
+offset_top = -180.0
+offset_right = -931.1542
+offset_bottom = 23.0
+texture_normal = ExtResource("10_mj5lg")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="OptionsButton" type="TextureButton" parent="." unique_id=609793397]
+offset_left = -1134.0
+offset_top = -407.0
+offset_right = -932.0
+offset_bottom = -205.0
+texture_normal = ExtResource("5_4ytvr")
+stretch_mode = 0
+
+[connection signal="pressed" from="PlayButton" to="." method="_on_button_play_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_button_exit_pressed"]
+[connection signal="pressed" from="ResetButton" to="." method="_on_reset_button_pressed"]
+[connection signal="pressed" from="InfoButton" to="." method="_on_info_button_pressed"]
+[connection signal="pressed" from="ShopButton" to="." method="_on_shop_button_pressed"]
+[connection signal="pressed" from="OptionsButton" to="." method="_on_options_button_pressed"]

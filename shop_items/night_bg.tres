@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ShopItem" format=3 uid="uid://bckapsx63dwfl"]
+
+[ext_resource type="Script" uid="uid://5wn0iwbys816" path="res://scripts/shop_item_resource.gd" id="1_j5sqo"]
+[ext_resource type="Texture2D" uid="uid://d35ppv0c3vxd1" path="res://assets/sprites/background-night.png" id="2_7lw3p"]
+[ext_resource type="Texture2D" uid="uid://dmhfq8swmnh0i" path="res://assets/shop_items/background-night.png" id="2_eb1od"]
+
+[resource]
+script = ExtResource("1_j5sqo")
+name = "Night BG"
+type = "BG"
+texture = ExtResource("2_7lw3p")
+texture_preview = ExtResource("2_eb1od")
+cost = 100
+metadata/_custom_type_script = "uid://5wn0iwbys816"

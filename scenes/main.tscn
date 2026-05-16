@@ -1,0 +1,177 @@
+[gd_scene format=3 uid="uid://ng888lhpxpv5"]
+
+[ext_resource type="Texture2D" uid="uid://bm5mj6dvcjccw" path="res://assets/sprites/base.png" id="1_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://cf7pyp70jqnui" path="res://scenes/bird.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://bgr46hhhyyk4v" path="res://scripts/pipe_spawner.gd" id="2_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://d35ppv0c3vxd1" path="res://assets/sprites/background-night.png" id="2_tbgi4"]
+[ext_resource type="Texture2D" uid="uid://t75l7benogil" path="res://assets/sprites/background-day.png" id="3_choun"]
+[ext_resource type="PackedScene" uid="uid://cnca4tmfyw6y1" path="res://scenes/pipe.tscn" id="3_sugp2"]
+[ext_resource type="Script" uid="uid://i6t6p74souhj" path="res://scripts/UI.gd" id="6_tefeu"]
+[ext_resource type="Script" uid="uid://0h46j0gtu7vl" path="res://scripts/game_over_menu.gd" id="8_85g3d"]
+[ext_resource type="Texture2D" uid="uid://mmqltxh57rkq" path="res://assets/sprites/restart-button.png" id="8_tipki"]
+[ext_resource type="FontFile" uid="uid://cyc2pyhs5tqdc" path="res://assets/LCD16x2Remastered-RegularV2.otf" id="8_ya4ey"]
+[ext_resource type="Texture2D" uid="uid://dnc0ydlub01dr" path="res://assets/sprites/pause-button.png" id="10_eb6dy"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tbgi4"]
+texture = ExtResource("1_jyhfs")
+0:0/size_in_atlas = Vector2i(21, 7)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tefeu"]
+texture = ExtResource("2_tbgi4")
+0:0/size_in_atlas = Vector2i(18, 32)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_trceg"]
+texture = ExtResource("3_choun")
+0:51/size_in_atlas = Vector2i(58, 36)
+0:51/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_tefeu"]
+sources/0 = SubResource("TileSetAtlasSource_tbgi4")
+sources/1 = SubResource("TileSetAtlasSource_tefeu")
+sources/3 = SubResource("TileSetAtlasSource_trceg")
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_85g3d"]
+normal = Vector2(0, 1)
+distance = -204.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_choun"]
+distance = -215.0
+
+[node name="main" type="Node2D" unique_id=1811069491]
+
+[node name="BackGround3" type="Sprite2D" parent="." unique_id=524507668 groups=["bg"]]
+position = Vector2(239.94382, -17.999996)
+scale = Vector2(0.25, 0.255)
+
+[node name="BackGround2" type="Sprite2D" parent="." unique_id=1712846962 groups=["bg"]]
+position = Vector2(8.943817, -17.999996)
+scale = Vector2(0.25, 0.255)
+
+[node name="BackGround1" type="Sprite2D" parent="." unique_id=2015564362 groups=["bg"]]
+position = Vector2(-221.05618, -17.999996)
+scale = Vector2(0.25, 0.255)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1465232723]
+visible = false
+position = Vector2(-170, 16)
+tile_set = SubResource("TileSet_tefeu")
+
+[node name="Bird" parent="." unique_id=53193530 groups=["birds"] instance=ExtResource("1_o5qli")]
+position = Vector2(1, 0)
+
+[node name="Camera" type="Camera2D" parent="." unique_id=2091258027]
+zoom = Vector2(2, 2)
+
+[node name="PipeSpawner" type="Node2D" parent="." unique_id=739606236]
+position = Vector2(376, 0)
+script = ExtResource("2_0wfyh")
+pipeScene = ExtResource("3_sugp2")
+
+[node name="Timer" type="Timer" parent="PipeSpawner" unique_id=639666904]
+wait_time = 1.5
+autostart = true
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1900138883]
+process_mode = 3
+script = ExtResource("6_tefeu")
+
+[node name="MarginContainer" type="MarginContainer" parent="UI" unique_id=1703042878]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -1.0
+offset_bottom = 52.0
+grow_horizontal = 0
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/MarginContainer" unique_id=1698036696]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ScoreLabel" type="Label" parent="UI/MarginContainer/VBoxContainer" unique_id=862249178]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("8_ya4ey")
+theme_override_font_sizes/font_size = 15
+
+[node name="BestScoreLabel" type="Label" parent="UI/MarginContainer/VBoxContainer" unique_id=607589336]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("8_ya4ey")
+theme_override_font_sizes/font_size = 15
+
+[node name="TotalScoreLabel" type="Label" parent="UI/MarginContainer/VBoxContainer" unique_id=773949189]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("8_ya4ey")
+theme_override_font_sizes/font_size = 15
+
+[node name="MarginContainer2" type="MarginContainer" parent="UI" unique_id=89810122]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.6800009, 0.6800009)
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UI/MarginContainer2" unique_id=1468064053]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="PauseButton" type="TextureButton" parent="UI/MarginContainer2/HBoxContainer" unique_id=404149960]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+texture_normal = ExtResource("10_eb6dy")
+stretch_mode = 0
+
+[node name="GameOverMenu" type="CanvasLayer" parent="UI" unique_id=389588453]
+unique_name_in_owner = true
+visible = false
+script = ExtResource("8_85g3d")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/GameOverMenu" unique_id=1218111570]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -87.0
+offset_top = -56.5
+offset_right = 87.0
+offset_bottom = 56.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="EndLabel" type="Label" parent="UI/GameOverMenu/VBoxContainer" unique_id=1772021970]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.972549, 0.49019608, 0.22745098, 1)
+theme_override_colors/font_outline_color = Color(0.15294118, 0.14509805, 0.35686275, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("8_ya4ey")
+theme_override_font_sizes/font_size = 30
+text = "Game Over"
+
+[node name="RestartButton" type="TextureButton" parent="UI/GameOverMenu/VBoxContainer" unique_id=187658732]
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("8_tipki")
+stretch_mode = 0
+
+[node name="WorldBorders" type="Node2D" parent="." unique_id=1181691372]
+
+[node name="TopBorder" type="StaticBody2D" parent="WorldBorders" unique_id=1175902703]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBorders/TopBorder" unique_id=1006332169]
+shape = SubResource("WorldBoundaryShape2D_85g3d")
+
+[node name="BottomBorder" type="StaticBody2D" parent="WorldBorders" unique_id=1352540927]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBorders/BottomBorder" unique_id=719798162]
+shape = SubResource("WorldBoundaryShape2D_choun")
+
+[connection signal="timeout" from="PipeSpawner/Timer" to="PipeSpawner" method="_on_timer_timeout"]
+[connection signal="pressed" from="UI/MarginContainer2/HBoxContainer/PauseButton" to="UI" method="_on_pause_button_pressed"]
+[connection signal="pressed" from="UI/GameOverMenu/VBoxContainer/RestartButton" to="UI/GameOverMenu" method="_on_texture_button_pressed"]
