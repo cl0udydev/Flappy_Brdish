@@ -51,6 +51,26 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
+[node name="Version_1_8" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=781669342]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 40
+text = "Version 1.0.0: (16.05.26)"
+
+[node name="Version_1_7_info2" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=971036508]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("3_1ow7r")
+theme_override_font_sizes/font_size = 30
+text = "
+-основной релиз
+"
+
 [node name="Version_1_7" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=1553586736]
 layout_mode = 2
 size_flags_horizontal = 0
@@ -275,7 +295,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_1ow7r")
 theme_override_font_sizes/font_size = 50
-text = "Game was created by cloudyDev
+text = "Game was created by cloudydev
 "
 
 [node name="PatchNoteLabel" type="Label" parent="." unique_id=403669495]

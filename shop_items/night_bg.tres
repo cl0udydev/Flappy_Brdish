@@ -6,7 +6,7 @@
 
 [resource]
 script = ExtResource("1_j5sqo")
-name = "Night BG"
+name = "Night"
 type = "BG"
 texture = ExtResource("2_7lw3p")
 texture_preview = ExtResource("2_eb1od")

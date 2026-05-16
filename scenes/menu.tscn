@@ -111,7 +111,7 @@ theme_override_fonts/font = ExtResource("2_vjb58")
 theme_override_font_sizes/font_size = 40
 
 [node name="VersionLabel" type="Label" parent="." unique_id=510483076]
-offset_left = 536.0
+offset_left = 356.0
 offset_top = 552.0
 offset_right = 1136.0
 offset_bottom = 632.0
@@ -119,7 +119,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("2_vjb58")
 theme_override_font_sizes/font_size = 50
-text = "Beta 1.0.9"
+text = "Version 1.0.0"
 
 [node name="TitleLabel" type="Label" parent="." unique_id=1534791385]
 offset_left = -580.0

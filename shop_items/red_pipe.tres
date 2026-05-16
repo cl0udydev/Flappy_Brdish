@@ -6,7 +6,7 @@
 
 [resource]
 script = ExtResource("1_57268")
-name = "Red pipe"
+name = "Red"
 type = "PIPE"
 texture = ExtResource("2_f4dpg")
 texture_preview = ExtResource("3_ha4dq")
